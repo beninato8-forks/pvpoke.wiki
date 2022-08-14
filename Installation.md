@@ -1,5 +1,3 @@
-# Installation
-
 To begin, you’ll need:
 
 1. Apache
