@@ -14,7 +14,7 @@ Lowercase string used as a cup ID in formats and URLs. The cup name must contain
 String displayed in the UI, only visible in the Custom Rankings advanced settings.
 
 ### include
-Array of filter objects that define Pokemon eligibility. A Pokemon must match all `include` filters to be eligible, or be explicitly listed in an `id` filter.
+Array of filter objects that define Pokemon eligibility. A Pokemon must match all `include` filters to be eligible, or be explicitly listed in an `id` filter. This array can be empty (an empty array allows all Pokemon except those that meet the `exclude` criteria).
 
 A filter object has the following properties:
 
@@ -48,3 +48,37 @@ A `tier` object has the following properties:
 
 * `points` - Integer value for the point cost of a Pokemon in the tier.
 * `pokemon` - Array of Pokemon ID's. Shadow versions of the listed Pokemon are automatically included in point calculation and don't need to be explicitly listed.
+
+### Example Cup Data
+
+Below is an example of a cup JSON object.
+
+`{
+	"name": "venture",
+	"title": "Venture Cup",
+	"include": [],
+	"exclude": [{
+		"filterType": "type",
+		"values": ["dark", "fairy", "steel"]
+	}, {
+		"filterType": "tag",
+		"values": ["mega"]
+	}, {
+		"filterType": "id",
+		"values": ["chansey", "pidgeot"]
+	}],
+	"tierRules": {
+		"max": 20,
+		"floor": 1,
+		"tiers": [{
+			"points": 10,
+			"pokemon": ["hypno", "hypno_shadow", "lickitung", "altaria", "froslass", "cresselia", "marowak_alolan"]
+		}, {
+			"points": 6,
+			"pokemon": ["dewgong", "lapras", "snorlax", "dragonair", "politoed", "kingdra", "vigoroth", "medicham", "regirock", "deoxys_defense", "munchlax", "lickilicky", "jellicent", "galvantula", "talonflame", "dragalge", "lugia"]
+		}, {
+			"points": 4,
+			"pokemon": ["machamp", "haunter", "gengar", "dragonite", "mew", "lanturn", "wobbuffet", "mantine", "swampert", "pelipper", "zangoose", "whiscash", "cradily", "dusclops", "tropius", "sealeo", "pachirisu", "drifblim", "abomasnow", "crustle", "stunfisk", "goodra", "graveler_alolan", "sirfetchd", "nidoqueen", "flygon"]
+		}]
+	}
+}`
