@@ -85,3 +85,46 @@ Below is an example of a cup JSON object.
 	}
 }
 ```
+
+## Format Data Structure
+
+Each format object listed in `data/gamemaster/formats.json` controls which formats are listed in the UI of the Rankings, Team Builder, and Multi-Battle dropdowns. Note that Great League, Ultra League, and Master League are listed by default and not included in the data files. A format JSON object can contain the following properties and values.
+
+### title
+String displayed in the UI for the site's format select dropdowns.
+
+### cup
+String of the associated `cup` object. This must match the cup's `name` property.
+
+### cp
+Integer value for the format's league CP. Accepted values are `500` `1500` `2500` `10000` (`10000` is the site's CP limit for Master League).
+
+### meta
+String of the format's meta group. This must match the filename of the JSON file located in the `data/groups` directory (do not include the `.json` file extension).
+
+### showCup
+Boolean that controls if this format is listed in the Multi-Battle cup select dropdown.
+
+### showFormat
+Boolean that controls if this format is listed in the Rankings and Team Builder dropdowns.
+
+### showMeta
+Boolean that controls if this format is listed in Custom Multi-Battle "quick fill" dropdown.
+
+The above values are usually `true` for all active formats. Formats that are inactive or contain Multi-Battle resources for community cups may have one or more of these set to `false`.
+
+### Example Format Data
+
+Below is an example of a format JSON object.
+
+```json
+{
+	"title": "Master League (Premier Classic)",
+	"cup": "premierclassic",
+	"cp": 10000,
+	"meta": "masterpremierclassic",
+	"showCup": false,
+	"showFormat": false,
+	"showMeta": true
+}
+```
