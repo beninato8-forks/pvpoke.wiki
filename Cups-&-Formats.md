@@ -1,6 +1,6 @@
 PvPoke's Rankings and Team Builder rely on two key data structures, cups and formats.
 
-* A _cup_ contains a specific set of rules that define which Pokemon are eligible. Cup data is stored in `data/gamemaster/cups` directory in individual JSON files. Cup data is league agnostic - they can take place in any league.
+* A _cup_ contains a specific set of rules that define which Pokemon are eligible. Cup data is stored in `data/gamemaster/cups` directory in individual JSON files. Cup data is league agnostic - a cup can take place in any league.
 * A _format_ includes a league CP and a cup name that refers to the cup data described above. Format data is stored in `data/gamemaster/formats.json`.
 
 ## Cup Data Structure
