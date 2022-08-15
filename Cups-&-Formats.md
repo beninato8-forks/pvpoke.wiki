@@ -5,7 +5,7 @@ PvPoke's Rankings and Team Builder rely on two key data structures, cups and for
 
 ## Cup Data Structure
 
-A cup JSON object can contain the following properties and values. You can quickly create a cup JSON object by with Custom Rankings feature's Import/Export Settings.
+A cup JSON object can contain the following properties and values. You can quickly obtain a cup's JSON object with Custom Rankings feature's Import/Export Settings.
 
 ### name
 Lowercase string used as a cup ID in formats and URLs. The cup name must contain alphanumeric characters only.
