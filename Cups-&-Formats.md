@@ -35,7 +35,7 @@ Integer with default value of `6`. Supported values are `3` for GO Battle League
 Integer that defines the number of restricted Pokemon allowed on a team.
 
 ### restrictedPokemon (optional)
-Array of Pokemon ID's that defined a cup's restricted Pokemon. Shadow Pokemon don't need to be explicitly listed.
+Array of Pokemon ID's that define a cup's restricted Pokemon list. Shadow Pokemon don't need to be explicitly listed.
 
 ### tierRules (optional)
 An object that defines points and eligibility in tier-based cups. This object has the following properties:
