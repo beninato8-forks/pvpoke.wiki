@@ -29,7 +29,7 @@ Array of filter objects that define excluded or banned Pokemon. A Pokemon is exc
 Integer with default value of `50`. This value can be set to `40` for classic cups. `40` and `50` are the only supported values.
 
 ### partySize (optional)
-Integer with default value of `6`. Supported values are `3` for GO Battle League cups, and `8` for show 8 ban 2 formats. This value is used by the Train feature to disable the "Tournament (6v6)" mode for these cups. It is also used by the Team Builder to set the default team size to `8` for cups with a `partySize` value of `8`.
+Integer with default value of `6`. Supported values are `3` for GO Battle League cups, and `8` for show 8 ban 2 cups. This value is used by the Train feature to disable the "Tournament (6v6)" mode for these cups. It is also used by the Team Builder to set the default team size to `8` for cups with a `partySize` value of `8`.
 
 ### restrictedPicks (optional)
 Integer that defines the number of restricted Pokemon allowed on a team.
@@ -38,7 +38,7 @@ Integer that defines the number of restricted Pokemon allowed on a team.
 Array of Pokemon ID's that defined a cup's restricted Pokemon. Shadow Pokemon don't need to be explicitly listed.
 
 ### tierRules (optional)
-An object that defines points and eligibility in tier-based formats. This object has the following properties:
+An object that defines points and eligibility in tier-based cups. This object has the following properties:
 
 * `max` - Integer maximum number of points allowed on a team.
 * `floor` - Integer point value for Pokemon that are eligible in the cup but not defined in a tier (ie the lowest tier).
