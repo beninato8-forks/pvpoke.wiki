@@ -14,6 +14,19 @@ The files above are compiled from separate JSON files for each category of data.
 
 These files are separated to help maintain the game data and make searching for specific data entries easier.
 
+## Modifying & Compiling the Gamemaster Files
+
+If you are working with a local version of PvPoke and want to modify Pokemon or move data for personal use, you can do so by editing `gamemaster.json` directly. After making your changes, refresh your local copy of the website and the changes should be reflected with no additional steps. Note that these changes are likely to be incompatible with and overwritten by future site updates.
+
+If you are working on a forked version of the project or want to make changes to submit to the project, follow the workflow below:
+
+1. Modify one or more of the separate JSON files listed above. Do not modify `gamemaster.json` directly as compiling the gamemaster will overwrite those changes.
+2. In your project directory, visit the URL `src/data/compile.php' in your browser or click the "Compile Gamemaster" link in the Developer Panel. This will combine the contents of the separate JSON files into `gamemaster.json`. You should then see the changes reflected on the site.
+
+If site content fails to load after performing these steps, it's likely there is an error in your JSON syntax. You can validate the JSON file you modified at [jsonlint.com](https://jsonlint.com/) to identify any errors.
+
+Note that modifying gamemaster data will not change ranking results because the ranking data is pregenerated. However, changes to the gamemaster will reflect in custom rankings.
+
 ## GameMaster.js
 
 The `GameMaster.js` script is loaded on almost all pages and contains methods to load and interact with the gamemaster files above. It is a singleton object (only one instance of it can exist at a time) and this instance can be globally access through `GameMaster.getInstance()`. It is usually assigned the variable name `gm` for shorthand.
