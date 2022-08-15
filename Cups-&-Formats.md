@@ -53,7 +53,8 @@ A `tier` object has the following properties:
 
 Below is an example of a cup JSON object.
 
-`{
+```json
+{
 	"name": "venture",
 	"title": "Venture Cup",
 	"include": [],
@@ -81,4 +82,5 @@ Below is an example of a cup JSON object.
 			"pokemon": ["machamp", "haunter", "gengar", "dragonite", "mew", "lanturn", "wobbuffet", "mantine", "swampert", "pelipper", "zangoose", "whiscash", "cradily", "dusclops", "tropius", "sealeo", "pachirisu", "drifblim", "abomasnow", "crustle", "stunfisk", "goodra", "graveler_alolan", "sirfetchd", "nidoqueen", "flygon"]
 		}]
 	}
-}`
+}
+```
