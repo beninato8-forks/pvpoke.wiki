@@ -20,6 +20,7 @@ A filter object has the following properties:
 
 * `filterType` - A string defining the type of filter. Common values include `type`, `id`, and `tag`. A full list of filters can be found on the Custom Rankings page.
 * `values` - An array of values for the filter.
+* `leagues` (optional) - An array of integer CP values for leagues to apply the specific filter. For example, this property is used for the Remix cup to define different `exclusion` lists in different leagues.
 * `includeShadows` (optional) - A boolean for the `id` filter that defines if the filter includes Shadow versions of the listed Pokemon. This value is `false` by default for `include` filters and `true` by default for `exclude` filters.
 
 ### exclude
