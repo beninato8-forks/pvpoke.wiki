@@ -1,3 +1,5 @@
+## Running PvPoke with XAMPP/MAMPP
+
 To begin, you’ll need:
 
 1. Apache
@@ -36,3 +38,16 @@ To the following:
 You can also set this specifically for the project directory. You may need to restart the server afterward.
 
 You can also run PvPoke on a different environment. Note that some developer features will only appear when "localhost" is part of the hostname.
+
+### Running PvPoke with docker
+
+You can easily run PvPoke using docker by following these steps:
+
+1. [Install docker](https://docs.docker.com/engine/install/)
+2. [Install docker-compose](https://docs.docker.com/compose/install/)
+3. Run PvPoke using the following command from the directory where you extracted (or cloned) PvPoke files:
+```bash
+$ docker-compose -f docker/docker-compose.yml up --build
+```
+
+This also works with [podman](https://podman.io/getting-started/installation) and [podman-compose](https://github.com/containers/podman-compose)
