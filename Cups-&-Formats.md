@@ -111,6 +111,9 @@ Boolean that controls if this format is listed in the Rankings and Team Builder 
 ### showMeta
 Boolean that controls if this format is listed in Custom Multi-Battle "quick fill" dropdown.
 
+### hideRankings
+Boolean that will remove the format from the Rankings page dropdown. This may be used for formats that require Team Builder support but not ranking support (such as Cliffhanger).
+
 The above values are usually `true` for all active formats. Formats that are inactive or contain Multi-Battle resources for community cups may have one or more of these set to `false`.
 
 ### Example Format Data
