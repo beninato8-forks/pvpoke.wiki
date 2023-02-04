@@ -1,9 +1,9 @@
-## Running PvPoke with XAMPP/MAMPP
+### Manual Installation (XAMPP / MAMP)
 
 To begin, you’ll need:
 
-1. Apache
-2. PHP (5.6.3 or higher)
+1. Apache (the server, not the attack helicopter)
+2. PHP (let’s say 5.6.3 or higher, I’m really not doing anything fancy here so you can probably go lower but I’m not sure PHP is something you want to play limbo with)
 
 If you’re starting from scratch, recommend installing your flavor of [XAMPP](https://www.apachefriends.org/index.html) or [MAMP](https://www.mamp.info/en/). Make sure to install the Apache and PHP modules. Once installed:
 
@@ -37,9 +37,7 @@ To the following:
 
 You can also set this specifically for the project directory. You may need to restart the server afterward.
 
-You can also run PvPoke on a different environment. Note that some developer features will only appear when "localhost" is part of the hostname.
-
-### Running PvPoke with docker
+### Docker Installation
 
 You can easily run PvPoke using docker by following these steps:
 
@@ -49,5 +47,11 @@ You can easily run PvPoke using docker by following these steps:
 ```bash
 $ docker-compose -f docker/docker-compose.yml up --build
 ```
+4. In your browser, navigate to `localhost/pvpoke/src` and the site should run.
 
 This also works with [podman](https://podman.io/getting-started/installation) and [podman-compose](https://github.com/containers/podman-compose)
+
+
+### Notes
+
+You can also run PvPoke on a different environment. Note that some developer features will only appear when "localhost" is part of the hostname. You can modify the checks in `header.php`, `footer.php`, and `GameMaster.js` to support your local environment.

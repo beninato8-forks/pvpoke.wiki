@@ -131,3 +131,36 @@ Below is an example of a format JSON object.
 	"showMeta": true
 }
 ```
+
+## Group Data Struture
+
+Each JSON file listed in `data/groups` directory contains a list of Pokemon that make up the most common / relevant Pokemon for the specified meta. These groups can be used in places like the quick select list for Matrix Battles and Custom Threats for Team Builder.
+
+The name of each file in the directory corresponds to the `meta` field of an entry in `formats.json`. Each group contains a list with each element having the following properties.
+
+### speciesId
+String that matches a `speciesId` found in `data/gamemaster/pokemon.json`
+
+### fastMove
+String that matches one of the elements of `fastMoves` from the above Pokemon in `data/gamemaster/pokemon.json`.
+
+### chargedMoves
+Array of 2 Strings that are both elements of `chargedMoves` from the above Pokemon in `data/gamemaster/pokemon.json`
+
+
+### Example Group Data
+
+```json
+[
+	{
+		"speciesId":"azumarill",
+		"fastMove":"BUBBLE",
+		"chargedMoves":["ICE_BEAM","PLAY_ROUGH"]
+	},
+	{
+		"speciesId":"walrein",
+		"fastMove":"POWDER_SNOW",
+		"chargedMoves":["ICICLE_SPEAR","EARTHQUAKE"]
+	}
+]
+```
